@@ -4,6 +4,33 @@ text
 
 # Methods
 
+### Sorting & Shuffling:
+
+The overall efficiency of the entire process is based not only on accuracy but also speed, and the speed of the overall process not only relates to the method of processing pre-selected pools & pairs, but also how those pools and pairs were ordered and created themselves. 
+
+**Shuffling:**
+
+Shuffled lists used in the Random Mating Pool, Semi-Random Mating Pool, etc use the computer-based, modern version of the Fisher-Yates shuffling algorithm which runs at a time complexity of O(n), up from O(n^2) in the more naïve version.
+
+**Sorting:**
+
+The use of a sort was pre-selected. A bubble sort was the first sorting method that came to mind, but upon research it was quickly discovered that mergesorts and timsorts were more efficient options 
+
+![](https://i.imgur.com/ejgAzZt.png)
+
+> **Bubble Sort** complexity
+
+With timsorts using an insertion sorting method, making merge sorts asymptotically faster than timsort up to a certain threshold. Timsorts, being based on merge sorts, can prove to be faster when dealing with the right-sized data chunks. Real world examples seem to utilise a hybridised technique, using divide-and-conquer methods such as merge sort for large sets of data before sorting the smaller pieces with an insertion method. Sorting in this project utilising a C# port of the Python timsort by Tim Peters, ported by Josh Block.
+
+![](https://i.imgur.com/pWYJsKY.png)
+
+> **Merge Sort** complexity
+
+![](https://i.imgur.com/b5wz4lw.png)
+
+> **TimSort** complexity
+
+
 ### Crossover Operators:
 
 _Fdsfdsf_
