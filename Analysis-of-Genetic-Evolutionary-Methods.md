@@ -4,6 +4,78 @@ text
 
 # Methods
 
+### Crossover Operators:
+
+_Fdsfdsf_
+
+* **One Point Crossover:**
+This Crossover Operator returns a list of children whose chromosomes have been crossed at a supplied or randomly chosen single point in their parent's chromosome.
+
+* **_k_-Point Crossover:**
+This Crossover Operator returns a list of children whose chromosomes have been crossed k-times at supplied or randomly chosen points in their parent's chromosome.
+
+* **Uniform Crossover:**
+Summary Pull: This Crossover Operator creates a list of children whose genes are randomly chosen from their parents' on a per-gene basis with a weighted rating.
+
+* **Whole Arithmetic Crossover:**
+This Crossover Operator creates a list of children whose genes are a weighted average of both parents from the breeding parents pair.
+Child weighting should range between [0.0f, 1.0f], with the extremes fully favouring the genes of parent A or parent B respectively. If both children use the standard 0.5f weight, both children will be identical copies of one another and the perfect average of both parents.
+
+* **Single Arithmetic Crossover:**
+This Crossover Operator creates a list of children whose genes are identical to one parent of the breeding pair except at the crossover point where that gene is a weighted average of both parents.
+Child weighting should range between [0.0f, 1.0f], with the extremes fully favouring the genes of parent A or parent B respectively. If both children use the standard 0.5f weight, both children will be identical copies of one another and the perfect average of both parents.
+
+* **Simple Arithmetic Crossover:**
+This Crossover Operator creates a list of children whose genes are identical to one parent of the breeding pair before the crossover point, and a weighted average of both parents after the crossover point.
+Child weighting should range between [0.0f, 1.0f], with the extremes fully favouring the genes of parent A or parent B respectively. If both children use the standard 0.5f weight, both children will be identical copies of one another and the perfect average of both parents.
+
+* **Davis’ Order (OX1) Crossover:**
+Davis’ Order is intended to make permutation based crossovers more workable by recording data of the transmission. For child A a middle allele set is chosen from parent A, while parent B’s non-present remaining alleles are wrapped around the central set. The inverse operation is performed on the second child.
+
+
+### Mating Pools:
+
+_Evaluate the effect different methods for selecting a mating pool from the general population will have on the speed or number of generations needed in finding the optimal solution._
+
+* **Fittest Selection:**
+The mating pool is selected out of the fittest individuals in the last generation of the population.
+
+* **Random Selection:**
+The mating pool is selected out of random individuals from the last generation of the population.
+
+* **Semi-Random Selection:**
+The mating pool is selected out of the fittest individuals of the last generation of the population, with a f
+
+
+### **Breeding Pairs:**
+
+_Evaluate the effect of breeding pair selection methods from within a designated mating pool on the speed or number of generations needed in finding the optimal solution._
+
+* **Fitness Pairing:**
+Breeding pairs are chosen from the mating pool based on their fitness scores.
+
+* **Sequential Pairing:**
+Breeding pairs are chosen from the mating pool based solely on their index in the mating pool.
+
+* **Narrow Random Pairing:**
+Breeding pairs are selected randomly from the mating pool.
+
+* **Broad Random Pairing:**
+Breeding pairs are selected randomly from the full population.
+
+* **Equity Pairing:**
+Breeding pairs are selected from the mating pool by a combination of highest and lowest scores.
+
+* **Alpha-A Pairing:**
+Breeding pairs are created from a mating pool where one of the parents is always the entity with the highest scoring fitness score, including an asexually reproduced clone.
+
+* **Equal Prince Pairing:**
+This Breeding Pair Selector returns pairings where the even numbers alternate between the two fittest parents, while the odd numbers descend sequentially through the remaining fittest entities. The two fittest entities each become a parent, breeding with half of the remaining mating pool by alternating descending fitness scores.
+
+* **Unequal Prince Pairing:**
+This Breeding Pair Selector returns pairings where the first half of the even numbers contains the most fit parent, while the latter half contains the second most fit parent. The odd numbers descend sequentially through the remaining fittest entities.The two fittest entities each become a parent, breeding with half of the remaining mating pool where the remaining fittest breed with the Prince A, whilst the lowest half breed with Prince B.
+
+
 # Sources & Tutorials
 _The following have_ not _been formatted to the APA style guides._
 
@@ -12,10 +84,10 @@ Tutorials:
 * Advanced Tools Lecture 004: Artificial Intelligence & Pac-Man
 * Advanced Tools Lecture 007: Machine Learning & Deep Learning
 
-* TutorialPoint: Genetic Algorithms
+* TutorialPoint: Genetic Algorithms:
 https://www.tutorialspoint.com/genetic_algorithms
 
-* Wikipedia: Crossover
+* Wikipedia: Crossover:
 https://en.wikipedia.org/wiki/Crossover_(genetic_algorithm)
 
 * Dr Masoud Yaghini: The Component of Genetic Algorithms:
