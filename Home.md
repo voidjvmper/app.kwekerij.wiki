@@ -2,5 +2,5 @@ Welcome to the app.kwekerij wiki!
 
 * Use Cases
 * Disclaimer
-* Analysis of Genetic Evolutionary Methods
+* [Analysis of Genetic Evolutionary Methods](https://github.com/voidjvmper/app.kwekerij/wiki/Analysis-of-Genetic-Evolutionary-Methods)
 * Links & More
