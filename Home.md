@@ -1,4 +1,6 @@
-Welcome to the app.kwekerij wiki!
+# Home
+
+## Welcome to the app.kwekerij wiki.
 
 * Use Cases
 * Disclaimer
