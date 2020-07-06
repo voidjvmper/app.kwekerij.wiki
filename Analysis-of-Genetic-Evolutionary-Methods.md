@@ -33,7 +33,7 @@ With timsorts using an insertion sorting method, making merge sorts asymptotical
 
 ### Crossover Operators:
 
-_Fdsfdsf_
+_Crossover remains the core concept of Genetic Algorithms. The use of different Crossover Operators allows for different and tuned methods of approach to the reproductive recombination of the algorithm._
 
 * **One Point Crossover:**
 This Crossover Operator returns a list of children whose chromosomes have been crossed at a supplied or randomly chosen single point in their parent's chromosome.
