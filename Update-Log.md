@@ -1,7 +1,3 @@
-### **Update Log:**
-
-***
-
 ### Update 0.1.10
 _Core Functionality_
 
