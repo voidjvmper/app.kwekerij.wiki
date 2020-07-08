@@ -1,4 +1,6 @@
-Update Log:
+### **Update Log:**
+
+***
 
 ### Update 0.1.10
 _Core Functionality_
@@ -72,9 +74,9 @@ _UI and EventQueue_
 
 _Davis' Operator_
 
-*\ + Added a currently unfinished start of the Davis' OX1 Crossover Operator. Returns null int[] as of now
+* \+ Added a currently unfinished start of the Davis' OX1 Crossover Operator. Returns null int[] as of now
 
-o Fixed a bug using incorrectly gene index variables in the Uniform Crossover Operator
+* o Fixed a bug using incorrectly gene index variables in the Uniform Crossover Operator
 
 ### Update 0.1.3
 
@@ -82,9 +84,9 @@ o Fixed a bug using incorrectly gene index variables in the Uniform Crossover Op
 
 _Operator and Arithmetic base classes, and 2 new COs_
 
-*\ + Added 2 new Crossover Operators in Single and Simple Arithmetic
-*\ + Added a base class for all Crossover Operators to inherit from, reducing duplicate code in the crossover algorithm
-*\ + Added an Arithmetic Crossover base class that allows all Arithmetic-styled Crossovers to inherit from, reducing duplicate code
+* \+ Added 2 new Crossover Operators in Single and Simple Arithmetic
+* \+ Added a base class for all Crossover Operators to inherit from, reducing duplicate code in the crossover algorithm
+* \+ Added an Arithmetic Crossover base class that allows all Arithmetic-styled Crossovers to inherit from, reducing duplicate code
 
 ### Update 0.1.2
 
