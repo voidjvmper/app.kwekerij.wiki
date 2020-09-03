@@ -104,36 +104,37 @@ This Breeding Pair Selector returns pairings where the first half of the even nu
 
 
 # Sources & Tutorials
-_The following have_ not _been formatted to the APA style guides._
 
-Tutorials:
+* Serpa, Y.R., (2020) _Advanced Tools Lecture 004: Artificial Intelligence & Pac-Man_ [PDF] 
 
-* Advanced Tools Lecture 004: Artificial Intelligence & Pac-Man
-* Advanced Tools Lecture 007: Machine Learning & Deep Learning
+* Serpa, Y.R., (2020) _Advanced Tools Lecture 007: Machine Learning & Deep Learning_ [PDF]
 
-* TutorialPoint: Genetic Algorithms:
+* TutorialPoint. (n.d.) _Genetic Algorithms_
 https://www.tutorialspoint.com/genetic_algorithms
 
 * Wikipedia: Crossover:
 https://en.wikipedia.org/wiki/Crossover_(genetic_algorithm)
 
-* Dr Masoud Yaghini: The Component of Genetic Algorithms:
+* Dr Yaghini, M. (2009) _The Component of Genetic Algorithms_ [PDF] Retrieved from:
 http://webpages.iust.ac.ir/yaghini/Courses/AOR_881/Genetic%20Algorithms_04.pdf
 
-* Urban Agriculture:
+* Wagester, T., Glasener, K., Ohlhorst, S. (n.d.) _Urban Agriculture— Cultivating ‘Life’ in the City:
+Building Blocks to Ensure Intended Impacts and Growth_ [PDF] Retrieved from:
 https://www.soils.org/files/science-policy/caucus/briefings/urban-ag.pdf
 
-* Building Healthy Soils for Urban Farming:
+* Dr Githinji, L. (n.d.) _Building Healthy Soils for Urban Farming_ [PDF] Retrieved from:
 https://static1.squarespace.com/static/56bb6533c2ea51c6431244f6/t/5a09a4998165f515507d286d/1510581404253/Building+Healthy+Soil+for+Urban+Farming.pdf
 
-* Commercial Tomato Production:
+* Kelly, W.T. & Boyhan, G.E. (2013, December 7) _Commercial Tomato Production Handbook_ University of Georgia Extension:
 https://extension.uga.edu/publications/detail.html?number=B1312&title=Commercial%20Tomato%20Production%20Handbook#:~:text=Most%20cultivated%20tomatoes%20require%20around,70%20degrees%20F%20at%20night.
 
-* Grow Appalachia Nutrient Table:
+* Grow Appalachia (n.d.) _Feeding Your Plants_ 
 https://growappalachia.berea.edu/2019/05/02/feeding-your-plants/
 
-* Master OPT Order Crossover:
+* Departament de matemàtiques - Universitat Autònoma de Barcelona (n.d.) _Order Crossover (OX)_ [PDF] Retrieved from:
 http://mat.uab.cat/~alseda/MasterOpt/GeneticOperations.pdf
 
-* Plant Light Categories:
+* Starkweather, T., McDaniel, S., Mathias, K. E., Whitley, L. D., & Whitley, C. (1991, July). _A Comparison of Genetic Sequencing Operators._ In _ICGA_ (pp. 69-76).
+
+* The Sill. (n.d.) _Everything You Need To Know About Lighting_ 
 https://www.thesill.com/blogs/plants-101/lighten-up
