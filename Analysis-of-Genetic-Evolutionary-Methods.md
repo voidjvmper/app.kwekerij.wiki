@@ -10,17 +10,17 @@ The overall efficiency of the entire process is based not only on accuracy but a
 
 **Shuffling:**
 
-Shuffled lists used in the Random Mating Pool, Semi-Random Mating Pool, etc use the computer-based, modern version of the Fisher-Yates shuffling algorithm which runs at a time complexity of O(n), up from O(n^2) in the more naïve version.
+Shuffled lists used in the Random Mating Pool, Semi-Random Mating Pool, etc use the computer-based, modern version of the Fisher-Yates shuffling algorithm which runs at a time complexity of _O(n)_, up from _O(n<sup>2</sup>)_ in the more naïve version.
 
 **Sorting:**
 
-The use of a sort was pre-selected. A bubble sort was the first sorting method that came to mind, but upon research it was quickly discovered that mergesorts and timsorts were more efficient options 
+The use of a sort was pre-selected. A **bubble sorting** algorithm was the first sorting implementation that came to mind, however upon looking into it it is immediately evident that bubble sorting is an inefficient sorting method and other sort options such as **mergesorts** and **timsorts** would likely suit as much more efficient options. 
 
 ![](https://i.imgur.com/ejgAzZt.png)
 
 > **Bubble Sort** complexity
 
-With timsorts using an insertion sorting method, making merge sorts asymptotically faster than timsort up to a certain threshold. Timsorts, being based on merge sorts, can prove to be faster when dealing with the right-sized data chunks. Real world examples seem to utilise a hybridised technique, using divide-and-conquer methods such as merge sort for large sets of data before sorting the smaller pieces with an insertion method. Sorting in this project utilising a C# port of the Python timsort by Tim Peters, ported by Josh Block.
+Timsorts use an insertion sorting method, making merge sorts asymptotically faster than timsort up to a certain threshold. Timsorts, being based on merge sorts, can prove to be faster when dealing with the right-sized data chunks. Real world examples seem to utilise a hybridised technique, using divide-and-conquer methods such as merge sort for large sets of data before sorting the smaller pieces with an insertion method. Sorting in this project utilising a C# port of the Python timsort by Tim Peters, ported by Josh Block.
 
 ![](https://i.imgur.com/pWYJsKY.png)
 
